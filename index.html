@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>מבוא למערכות מידע וניהול נתונים</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 1em 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #003366, #0055a4);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .content {
+      background: white;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #003366;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: #eef5ff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea, button {
+      padding: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #ffcc00;
+      color: #003366;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background-color: #e6b800;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <h1>קורס: מבוא למערכות מידע וניהול נתונים</h1>
+        <ul>
+          <li><a href="#about">על הקורס</a></li>
+          <li><a href="#trends">מגמות בענף</a></li>
+          <li><a href="#team">צוות</a></li>
+          <li><a href="#contact">הרשמה</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>ברוכים הבאים לקורס המוביל בישראל</h2>
+    <p>הכרה מעמיקה במערכות מידע, ניהול נתונים, אבטחת מידע, AI, Cloud Computing ועוד – כל זה במקום אחד.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="content">
+    <div class="container">
+      <h2 class="section-title">על הקורס</h2>
+      <p style="text-align:center; font-size:1.1rem;">
+        קורס "מבוא למערכות מידע וניהול נתונים" נועד לספק יסודות רחביים ומעשיים בתחום המחשוב והאינפורמציה.
+        במהלך הקורס תלמדו כיצד מופעלים מערכות מידע, מהי חשיבות הנתונים בעולם המודרני, ואיך ניתן לנתח אותם,
+        לאבטח אותם ולהשתמש בהם לצורך קבלת החלטות חכמות.
+      </p>
+      <br/>
+      <div class="features">
+        <div class="feature-card">
+          <h3>בסיסים תיאורטיים</h3>
+          <p>הכרות עם עקרונות יסוד של מערכות מידע, מבנה מסדי נתונים ומודלים לוגיים.</p>
+        </div>
+        <div class="feature-card">
+          <h3>יישומים מעשיים</h3>
+          <p>עבודה עם SQL, Python, Excel ומערכות ניהול נתונים מודרניות.</p>
+        </div>
+        <div class="feature-card">
+          <h3>אבטחת מידע</h3>
+          <p>הכרות עם איום וסיכון, הצפנה, הגנת נתונים ומדיניות אבטחת מידע.</p>
+        </div>
+        <div class="feature-card">
+          <h3>אינטליגנציה המלאכותית</h3>
+          <p>שימוש בנתונים ובמודלים לניתוח חזוי, זיהוי דפוסים והחלטות מבוססות נתונים.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trends Section -->
+  <section id="trends" style="background:#f0f4ff;">
+    <div class="container">
+      <h2 class="section-title">מגמות מובילות בתחום</h2>
+      <ul style="list-style-type:square; padding-right:20px;">
+        <li><strong>Data Science & Analytics</strong>: ניתוח נתונים ומודלים סטטיסטיים</li>
+        <li><strong>Big Data</strong>: עיבוד海量 נתונים באמצעות Spark, Hadoop ועוד</li>
+        <li><strong>Cloud Computing</strong>: AWS, Azure, Google Cloud – פתרונות שרתים בענן</li>
+        <li><strong>AI & Machine Learning</strong>: למידת מכונה, Deep Learning, Vision</li>
+        <li><strong>Data Governance</strong>: שמירה על פרטיות, אבטחה וامتثال</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="content">
+    <div class="container">
+      <h2 class="section-title">צוות ההוראה</h2>
+      <div class="features">
+        <div class="feature-card">
+          <h3>דר' אברהם כהן</h3>
+          <p>מומחה במערכות מידע, מרצה באוניברסיטת תל אביב.</p>
+        </div>
+        <div class="feature-card">
+          <h3>שרה לוי</h3>
+          <p>Chief Data Officer سابقة בחברת הייטק מובילה.</p>
+        </div>
+        <div class="feature-card">
+          <h3>דניאל ברזילי</h3>
+          <p>מומחי AI ו-Cyber Security.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="background:#fff8e6;">
+    <div class="container">
+      <h2 class="section-title">הרשמה לקורס</h2>
+      <form id="registrationForm">
+        <input type="text" placeholder="שם מלא" required />
+        <input type="email" placeholder="כתובת אימייל" required />
+        <textarea rows="4" placeholder="מה מעניין אותך ללמוד?"></textarea>
+        <button type="submit">שלח</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 מבוא למערכות מידע וניהול נתונים | כל הזכויות שמורות</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('registrationForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert("תודה רבה על הרשמתך! נחזור אליך בהקדם.");
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
